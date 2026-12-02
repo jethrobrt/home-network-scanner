@@ -1,0 +1,14 @@
+# Scan outputs describe a real network — review before sharing
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
